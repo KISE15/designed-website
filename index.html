@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en" class="dark-mode">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K47 Services | Unified Experience</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- MODE TOGGLE -->
+    <button class="mode-toggle" id="modeToggle">
+        <i class="fas fa-moon"></i> Light Mode
+    </button>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <div class="logo">K47 SERVICES</div>
+            <nav class="main-nav">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#pages">Service Pages</a>
+                <a href="#search">Search</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="mobile-nav-toggle" id="mobileToggle">
+                  <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Your <span>Creative Partner</span> for Editing, Writing & Design</h1>
+            <p>Comprehensive solutions tailored to bring your vision to life — from polished content to stunning visuals.</p>
+            <a href="#services" class="btn btn-primary">Explore Services</a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- CORE SERVICES SECTION -->
+    <section id="services" class="services-section">
+        <div class="section-heading">
+            <h2>Our Core Services</h2>
+            <p>Everything you need to build a powerful brand presence</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-video"></i>
+                </div>
+                <h3>Professional Editing</h3>
+                <p>Precision editing for videos, audio files, documents and more — ensuring every detail is polished to perfection.</p>
+                <a href="#" class="service-link">Learn More</a>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-pencil-alt"></i>
+                </div>
+                <h3>Content Writing</h3>
+                <p>Compelling copy, blogs, scripts and marketing content tailored to resonate with your target audience.</p>
+                <a href="#" class="service-link">Learn More</a>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-paint-brush"></i>
+                </div>
+                <h3>Creative Design</h3>
+                <p>Branding, web design, graphics and visual assets that capture attention and tell your story.</p>
+                <a href="#" class="service-link">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICE PAGES SECTION -->
+    <section id="pages" class="service-pages-section">
+        <div class="section-heading">
+            <h2>Specialized Service Pages</h2>
+            <p>Dive deeper into each service with dedicated resources</p>
+        </div>
+        <div class="service-pages-grid">
+            <div class="service-page-card">
+                <div class="service-page-image">
+                    <img src="https://images.unsplash.com/photo-1618788372246-79faff0c3742?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Editing Services">
+                </div>
+                <div class="service-page-content">
+                    <h3>Editing Services</h3>
+                    <p>Professional video, audio and document editing with frame-by-frame precision. We handle everything from short clips to full-length productions.</p>
+                    <a href="editing.html" class="btn btn-primary">Visit Editing Page</a>
+                </div>
+            </div>
+            <div class="service-page-card">
+                <div class="service-page-image">
+                    <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Writing Services">
+                </div>
+                <div class="service-page-content">
+                    <h3>Writing Services</h3>
+                    <p>Engaging content crafted to connect with your audience — from blog posts and copywriting to scripts and technical documentation.</p>
+                    <a href="writing.html" class="btn btn-primary">Visit Writing Page</a>
+                </div>
+            </div>
+            <div class="service-page-card">
+                <div class="service-page-image">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Design Services">
+                </div>
+                <div class="service-page-content">
+                    <h3>Design Services</h3>
+                    <p>Stunning visuals including branding, web design, print materials and digital graphics that elevate your brand.</p>
+                    <a href="design.html" class="btn btn-primary">Visit Design Page</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEARCH SECTION -->
+    <section id="search" class="search-section">
+        <div class="section-heading">
+            <h2>Find What You Need</h2>
+            <p>Search our services or resources</p>
+        </div>
+        <div class="search-container">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" id="search-input" placeholder="Search services, resources or topics...">
+        </div>
+        <div id="search-results" class="search-results"></div>
+    </section>
+
+   <!-- CONTACT SECTION - FIXED LAYOUT -->
+<section id="contact" class="contact-section">
+    <div class="section-heading">
+        <h2>Get In Touch</h2>
+        <p>We're ready to help bring your ideas to life</p>
+    </div>
+    <div class="contact-container">
+        <div class="contact-info">
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <p>Nairobi, Kenya - Creative District</p>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <p>k47services@gmail.com</p>
+            </div>
+            <div class="contact-item">
+                <i class="fab fa-whatsapp"></i>
+                <p>+254 742 350 393</p>
+            </div>
+            <!-- MODERN SOCIAL ICONS -->
+            <div class="social-links">
+                <a href="https://wa.me/254742350393" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://instagram.com/dx_j3llic" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://tiktok.com/@pj" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+        <!-- FIXED FORM WITH EMAILJS INTEGRATION -->
+<form class="contact-form" id="contact-form"> <!-- MUST HAVE THIS ID -->
+    <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required> <!-- NAME ATTRIBUTE ADDED -->
+    </div>
+    <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required> <!-- NAME ATTRIBUTE ADDED -->
+    </div>
+    <div class="form-group">
+        <label for="service">Interested In</label>
+        <select id="service" name="service" required> <!-- NAME ATTRIBUTE ADDED -->
+            <option value="">Select a service</option>
+            <option value="editing">Editing</option>
+            <option value="writing">Writing</option>
+            <option value="design">Design</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea> <!-- NAME ATTRIBUTE ADDED -->
+    </div>
+    <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+    </div>
+</section>
+
+<!-- AMAZING FOOTER WITH SUBSCRIPTION -->
+<footer>
+    <div class="footer-top">
+        <div class="footer-logo">K47 SERVICES</div>
+        <p>Your trusted partner for editing, writing and design solutions across Kenya.</p>
+        <div class="social-links footer-social">
+            <a href="https://wa.me/254742350393" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://instagram.com/dx_j3llic" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://tiktok.com/@pj" target="_blank"><i class="fab fa-tiktok"></i></a>
+            <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+        </div>
+    </div>
+    <div class="footer-middle">
+        <div class="footer-column">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#pages">Service Pages</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h4>Our Services</h4>
+            <ul>
+                <li><a href="#">Video Editing</a></li>
+                <li><a href="#">Content Writing</a></li>
+                <li><a href="#">Brand Design</a></li>
+                <li><a href="#">Consultation</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h4>Contact Details</h4>
+            <ul>
+                <li><i class="fas fa-envelope"></i> k47services@gmail.com</li>
+                <li><i class="fab fa-whatsapp"></i> +254 742 350 393</li>
+                <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h4>Subscribe For Updates</h4>
+            <p>Get exclusive tips, offers & project showcases directly to your inbox</p>
+            <form class="subscribe-form" id="subscribe-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <div class="footer-bottom-left">
+            <p>&copy; 2024 K47 Services. All rights reserved.</p>
+        </div>
+        <div class="footer-bottom-right">
+            <a href="#">Privacy Policy</a>
+            <span>|</span>
+            <a href="#">Terms of Service</a>
+        </div>
+    </div>
+</footer>
+
+
+    <!-- JAVASCRIPT -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+
+// --------------------------
+// EMAILJS INITIALIZATION
+// --------------------------
+(function() {
+    emailjs.init("GvOQVv1eYepd3tT3M");
+    console.log("EmailJS initialized");
+})();
+
+
+// --------------------------
+// MODE TOGGLE
+// --------------------------
+const modeToggle = document.getElementById('modeToggle');
+const html = document.documentElement;
+
+if(modeToggle) {
+    modeToggle.addEventListener('click', () => {
+        html.classList.toggle('dark-mode');
+        html.classList.toggle('light-mode');
+
+        const icon = modeToggle.querySelector('i');
+        if(html.classList.contains('light-mode')) {
+            icon.classList.remove('fa-moon');
+            icon.classList.add('fa-sun');
+            modeToggle.innerHTML = '<i class="fas fa-sun"></i> Dark Mode';
+        } else {
+            icon.classList.remove('fa-sun');
+            icon.classList.add('fa-moon');
+            modeToggle.innerHTML = '<i class="fas fa-moon"></i> Light Mode';
+        }
+    });
+}
+
+
+// --------------------------
+// MOBILE NAV TOGGLE
+// --------------------------
+const mobileToggle = document.getElementById('mobileToggle');
+const mainNav = document.querySelector('.main-nav');
+
+if(mobileToggle && mainNav) {
+    mobileToggle.addEventListener('click', () => {
+        mainNav.classList.toggle('active');
+        const icon = mobileToggle.querySelector('i');
+        
+        if(mainNav.classList.contains('active')) {
+            icon.classList.remove('fa-bars');
+            icon.classList.add('fa-times');
+        } else {
+            icon.classList.remove('fa-times');
+            icon.classList.add('fa-bars');
+        }
+    });
+}
+
+
+// --------------------------
+// CONTACT FORM SUBMISSION
+// --------------------------
+const contactForm = document.getElementById('contact-form');
+if(contactForm) {
+    contactForm.addEventListener('submit', function(e) {
+        e.preventDefault(); // THIS STOPS SCROLL-TO-TOP
+        
+        // Get values using form elements directly (more reliable)
+        const formData = {
+            name: this.name.value,
+            email: this.email.value,
+            service: this.service.value,
+            message: this.message.value
+        };
+
+        // REPLACE THESE WITH YOUR ACTUAL EMAILJS IDs
+        emailjs.send("YOUR_SERVICE_ID_HERE", "YOUR_TEMPLATE_ID_HERE", formData)
+            .then((response) => {
+                console.log("Success:", response);
+                alert('Message sent successfully! 🎉');
+                contactForm.reset();
+            }, (error) => {
+                console.error("Error:", error);
+                alert(`Failed to send: ${error.text}`);
+            });
+    });
+}
+
+
+// --------------------------
+// SUBSCRIPTION FORM SUBMISSION
+// --------------------------
+const subscribeForm = document.getElementById('subscribe-form');
+if(subscribeForm) {
+    subscribeForm.addEventListener('submit', function(e) {
+        e.preventDefault(); // STOPS SCROLL-TO-TOP HERE TOO
+        const email = this.querySelector('input').value;
+
+        emailjs.send("service_u9s95nw", "template_bjv3pej", { email: email })
+            .then(() => {
+                alert('Subscribed successfully! ✨');
+                subscribeForm.reset();
+            }, (error) => {
+                alert(`Failed to subscribe: ${error.text}`);
+            });
+    });
+}
+
+
+// --------------------------
+// SEARCH FUNCTIONALITY
+// --------------------------
+const searchInput = document.getElementById('search-input');
+const searchResults = document.getElementById('search-results');
+const searchItems = [
+    { name: 'Video Editing', link: 'editing-page.html' },
+    { name: 'Content Writing', link: 'writing-page.html' },
+    { name: 'Brand Design', link: 'design-page.html' },
+    { name: 'Audio Editing', link: 'editing-page.html#audio' },
+    { name: 'Blog Writing', link: 'writing-page.html#blog' },
+    { name: 'Web Design', link: 'design-page.html#web' }
+];
+
+if(searchInput && searchResults) {
+    searchInput.addEventListener('input', () => {
+        const query = searchInput.value.toLowerCase().trim();
+        searchResults.innerHTML = '';
+
+        if(query.length > 0) {
+            const matches = searchItems.filter(item => 
+                item.name.toLowerCase().includes(query)
+            );
+
+            if(matches.length > 0) {
+                matches.forEach(item => {
+                    const result = document.createElement('a');
+                    result.href = item.link;
+                    result.className = 'search-result-item';
+                    result.textContent = item.name;
+                    searchResults.appendChild(result);
+                });
+            } else {
+                searchResults.innerHTML = '<div class="search-result-item">No results found</div>';
+            }
+        }
+    });
+}
+
+
+// --------------------------
+// SMOOTH SCROLLING
+// --------------------------
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href');
+        const targetElement = document.querySelector(targetId);
+        
+        if(targetElement) {
+            window.scrollTo({
+                top: targetElement.offsetTop - 80,
+                behavior: 'smooth'
+            });
+
+            const mainNav = document.querySelector('.main-nav');
+            const mobileToggle = document.getElementById('mobileToggle');
+            if(mainNav && mainNav.classList.contains('active')) {
+                mainNav.classList.remove('active');
+                mobileToggle.querySelector('i').classList.remove('fa-times');
+                mobileToggle.querySelector('i').classList.add('fa-bars');
+            }
+        }
+    });
+});
+
+
+// --------------------------
+// HEADER SCROLL EFFECT
+// --------------------------
+const header = document.querySelector('header');
+if(header) {
+    window.addEventListener('scroll', () => {
+        if(window.scrollY > 50) {
+            header.classList.add('scrolled');
+        } else {
+            header.classList.remove('scrolled');
+        }
+    });
+}
+
+}); 
+(function () {
+    emailjs.init("GvOQVv1eYepd3tT3M");
+})();
+
+document.getElementById("quote-request-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    emailjs.send(
+        "service_u9s95nw",
+        "template_bjv3pej",
+        {
+            name: document.getElementById("full-name").value,
+            email: document.getElementById("email").value,
+            service: document.getElementById("edit-type").value,
+            message: document.getElementById("project-details").value
+        }
+    ).then(() => {
+        alert("Message sent successfully ✔");
+        e.target.reset();
+    }).catch(() => {
+        alert("Failed to send ❌");
+    });
+});
+</script>
+</body>
+</html>

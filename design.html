@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K47STUDIOS Studio</title>
+    <link rel="stylesheet" href="css/design.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">K47STUDIOS</div>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <!-- Theme Toggle -->
+            <button class="theme-toggle" aria-label="Toggle dark mode">
+                <i class="fas fa-moon"></i>
+                <i class="fas fa-sun"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page 1: Home Section -->
+    <section id="home" class="section home-section">
+        <div class="container home-content">
+            <h1 class="animate-fade-in">Where Design Meets Purpose</h1>
+            <p class="animate-slide-up">Innovative solutions for a better world through thoughtful design.</p>
+            <a href="#services" class="btn animate-bounce-in">Explore Services</a>
+        </div>
+    </section>
+
+    <!-- Page 2: Services Section -->
+    <section id="services" class="section services-section">
+        <div class="container">
+            <h2 class="section-title animate-fade-in">Our Services</h2>
+            <div class="services-grid animate-slide-up">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-handshake-alt"></i>
+                    </div>
+                    <h3>Service Design</h3>
+                    <p>End-to-end design of service ecosystems to enhance user experience and operational efficiency.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-pencil-alt"></i>
+                    </div>
+                    <h3>UX Writing</h3>
+                    <p>Clear, concise, and user-centered copy that guides and engages users throughout their journey.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Biophilic Design</h3>
+                    <p>Integrating natural elements into built environments to boost well-being and sustainability.</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3>Circular Economy Design</h3>
+                    <p>Creating products and systems that minimize waste and maximize resource efficiency.</p>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Game Design</h3>
+                    <p>Designing immersive, engaging games with meaningful mechanics and compelling narratives.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 3: Portfolio Section -->
+    <section id="portfolio" class="section portfolio-section">
+        <div class="container">
+            <h2 class="section-title animate-fade-in">Featured Work</h2>
+            <div class="portfolio-filter animate-slide-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="service">Service Design</button>
+                <button class="filter-btn" data-filter="ux">UX Writing</button>
+                <button class="filter-btn" data-filter="bio">Biophilic</button>
+                <button class="filter-btn" data-filter="circular">Circular Economy</button>
+                <button class="filter-btn" data-filter="game">Game Design</button>
+            </div>
+            <div class="portfolio-grid animate-slide-up">
+                <!-- Portfolio Item 1 -->
+                <div class="portfolio-item" data-category="service">
+                    <img src="images/service-design-project.jpg" alt="Service Design Project">
+                    <div class="portfolio-overlay">
+                        <h3>Healthcare Service System</h3>
+                        <a href="#" class="view-btn">View Project</a>
+                    </div>
+                </div>
+                <!-- Portfolio Item 2 -->
+                <div class="portfolio-item" data-category="ux">
+                    <img src="images/ux-writing-project.jpg" alt="UX Writing Project">
+                    <div class="portfolio-overlay">
+                        <h3>FinTech App Copy</h3>
+                        <a href="#" class="view-btn">View Project</a>
+                    </div>
+                </div>
+                <!-- Portfolio Item 3 -->
+                <div class="portfolio-item" data-category="bio">
+                    <img src="images/biophilic-project.jpg" alt="Biophilic Design Project">
+                    <div class="portfolio-overlay">
+                        <h3>Office Space Transformation</h3>
+                        <a href="#" class="view-btn">View Project</a>
+                    </div>
+                </div>
+                <!-- Portfolio Item 4 -->
+                <div class="portfolio-item" data-category="circular">
+                    <img src="images/circular-project.jpg" alt="Circular Economy Project">
+                    <div class="portfolio-overlay">
+                        <h3>Sustainable Packaging Line</h3>
+                        <a href="#" class="view-btn">View Project</a>
+                    </div>
+                </div>
+                <!-- Portfolio Item 5 -->
+                <div class="portfolio-item" data-category="game">
+                    <img src="images/game-design-project.jpg" alt="Game Design Project">
+                    <div class="portfolio-overlay">
+                        <h3>Educational Puzzle Game</h3>
+                        <a href="#" class="view-btn">View Project</a>
+                    </div>
+                </div>
+                <!-- Portfolio Item 6 -->
+                <div class="portfolio-item" data-category="service">
+                    <img src="images/service-design-2.jpg" alt="Service Design Project 2">
+                    <div class="portfolio-overlay">
+                        <h3>Public Transit Service</h3>
+                        <a href="#" class="view-btn">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 4: About Section -->
+    <section id="about" class="section about-section">
+        <div class="container about-content">
+            <div class="about-image animate-fade-in">
+                <img src="images/studio-team.jpg" alt="Our Design Team">
+            </div>
+            <div class="about-text animate-slide-up">
+                <h2 class="section-title">Who We Are</h2>
+                <p>We’re a team of passionate designers dedicated to creating solutions that balance human needs, environmental responsibility, and business goals.</p>
+                <p>Our diverse expertise spans multiple design disciplines, allowing us to approach challenges from unique perspectives and deliver impactful results.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-number">8+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">120+</span>
+                        <span class="stat-label">Projects Completed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">45+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 5: Testimonials Section (Bonus Page to Make 6 Total) -->
+    <section id="testimonials" class="section testimonials-section">
+        <div class="container">
+            <h2 class="section-title animate-fade-in">What Clients Say</h2>
+            <div class="testimonials-slider animate-slide-up">
+                <div class="testimonial-card active">
+                    <p>"Their service design overhaul transformed our customer experience - we saw a 35% increase in satisfaction scores within 6 months."</p>
+                    <h4>- Jane Doe, CEO of HealthPlus</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>"The biophilic design for our office has boosted team productivity and reduced stress levels significantly. Absolutely brilliant work!"</p>
+                    <h4>- John Smith, Operations Director</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Their circular economy approach helped us cut material costs by 28% while making our products more sustainable. A win-win!"</p>
+                    <h4>- Maria Garcia, Product Manager</h4>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+
+  <section id="contact" class="contact-block">
+    <div class="section-heading">
+        <h2>Hire Us For Your Next Project</h2>
+        <p>Tell us about your design needs and we’ll send a custom quote within 24 hours</p>
+    </div>
+
+    <div class="contact-container">
+
+        <!-- ICONS ONLY -->
+        <div class="contact-info-panel">
+            <div class="info-item">
+                <a href="https://wa.me/254742350393" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+
+            <div class="info-item">
+                <a href="https://instagram.com/dx_jellic" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+
+            <div class="info-item">
+                <a href="https://www.tiktok.com/@pj" target="_blank">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+            </div>
+
+            <div class="info-item">
+                <a href="https://twitter.com/pj" target="_blank">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+            </div>
+
+            <div class="info-item">
+                <a href="mailto:edits@editcraftstudio.com">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- FORM -->
+        <form id="quote-request-form" class="quote-form">
+            <h3>Send Us A Design Request</h3>
+
+            <div class="form-group">
+                <label>Your Full Name</label>
+                <input type="text" id="full-name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" id="email" required>
+            </div>
+
+            <div class="form-group">
+                <label>Type of Editing</label>
+                <select id="edit-type" required>
+                    <option value="">Select Service</option>
+                    <option>Service Design</option>
+                    <option>UX Writing</option>
+                    <option>Biophilic Design</option>
+                    <option>Circular Economy Design</option>
+                    <option>Game Design</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Project Details</label>
+                <textarea id="project-details" rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="primary-btn">Send Request</button>
+        </form>
+
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <!-- BRAND -->
+        <div class="footer-brand">
+            <h3>K47STUDIOS</h3>
+            <p>
+              We deliver clean, modern design by emphasizing clarity, balance, and usability.
+             Every layout is thoughtfully structured, visually consistent, and focused on creating an intuitive, polished experience.
+            </p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="footer-contact">
+            <h4>Contact</h4>
+            <p><i class="fa-solid fa-envelope"></i>k47services@gmail.com</p>
+            <p><i class="fa-brands fa-whatsapp"></i> +254 742 350 393</p>
+            <p><i class="fa-solid fa-location-dot"></i> Nairobi, Kenya</p>
+        </div>
+
+        <!-- SOCIALS -->
+        <div class="footer-socials">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+                <a href="https://wa.me/254742350393" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a href="https://instagram.com/dx_jellic" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://www.tiktok.com/@pj" target="_blank">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+                <a href="https://twitter.com/pj" target="_blank">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+    <div class="footer-bottom">
+        <p>© 2026 K47STUDIOS. All rights reserved.</p>
+        <p>Built with precision in Nairobi 🇰🇪</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script>
+// Theme Toggle Functionality
+const themeToggle = document.querySelector('.theme-toggle');
+const body = document.body;
+
+// Check for saved theme preference or use light mode
+if (localStorage.getItem('darkTheme') === 'true' || 
+    (!localStorage.getItem('darkTheme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+    body.classList.add('dark-theme');
+}
+
+themeToggle.addEventListener('click', () => {
+    body.classList.toggle('dark-theme');
+    localStorage.setItem('darkTheme', body.classList.contains('dark-theme'));
+});
+
+// Portfolio Filter Functionality
+const filterBtns = document.querySelectorAll('.filter-btn');
+const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+        // Remove active class from all buttons
+        filterBtns.forEach(b => b.classList.remove('active'));
+        // Add active class to clicked button
+        btn.classList.add('active');
+
+        const filterValue = btn.getAttribute('data-filter');
+
+        portfolioItems.forEach(item => {
+            if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                item.style.display = 'block';
+                // Add animation when filtering
+                item.classList.add('animate-slide-up');
+                setTimeout(() => item.classList.remove('animate-slide-up'), 1000);
+            } else {
+                item.style.display = 'none';
+            }
+        });
+    });
+});
+
+// Testimonials Slider Functionality
+const testimonialCards = document.querySelectorAll('.testimonial-card');
+const prevBtn = document.querySelector('.slider-prev');
+const nextBtn = document.querySelector('.slider-next');
+let currentSlide = 0;
+
+function showSlide(index) {
+    // Hide all slides
+    testimonialCards.forEach(card => card.classList.remove('active'));
+    // Show selected slide
+    testimonialCards[index].classList.add('active');
+}
+
+prevBtn.addEventListener('click', () => {
+    currentSlide = (currentSlide === 0) ? testimonialCards.length - 1 : currentSlide - 1;
+    showSlide(currentSlide);
+});
+
+nextBtn.addEventListener('click', () => {
+    currentSlide = (currentSlide === testimonialCards.length - 1) ? 0 : currentSlide + 1;
+    showSlide(currentSlide);
+});
+
+// Auto-slide testimonials every 5 seconds
+setInterval(() => {
+    currentSlide = (currentSlide === testimonialCards.length - 1) ? 0 : currentSlide + 1;
+    showSlide(currentSlide);
+}, 5000);
+
+// Scroll Animation Trigger
+const sections = document.querySelectorAll('.section');
+
+function checkScroll() {
+    sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        const windowHeight = window.innerHeight;
+        
+        if (sectionTop < windowHeight * 0.8) {
+            section.querySelectorAll('.animate-fade-in, .animate-slide-up, .animate-bounce-in').forEach(el => {
+                el.style.animationPlayState = 'running';
+            });
+        }
+    });
+}
+
+// Initialize animations
+window.addEventListener('scroll', checkScroll);
+window.addEventListener('load', checkScroll);
+
+// Contact Form Submission Feedback
+const contactForm = document.querySelector('.contact-form');
+
+if (contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+        const submitBtn = contactForm.querySelector('.submit-btn');
+        const originalText = submitBtn.textContent;
+
+        // Prevent default to show feedback (remove if using actual form service)
+        // e.preventDefault();
+
+        // Show loading state
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+
+        // Reset after submission (simulated or real)
+        setTimeout(() => {
+            submitBtn.textContent = 'Sent Successfully!';
+            contactForm.reset();
+            
+            // Revert button text after 3 seconds
+            setTimeout(() => {
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
+            }, 3000);
+        }, 1500);
+    });
+}
+
+// Sticky Header Style Change
+const header = document.querySelector('.header');
+
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+        header.style.boxShadow = '0 4px 15px rgba(0,0,0,0.1)';
+        header.style.padding = '10px 0';
+    } else {
+        header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.05)';
+        header.style.padding = '15px 0';
+    }
+});
+emailjs.init("GvOQVv1eYepd3tT3M");
+document.addEventListener("DOMContentLoaded", () => {
+
+  const form = document.getElementById("quote-request-form");
+
+if (form) {
+    form.addEventListener("submit", e => {
+        e.preventDefault();
+        e.stopPropagation();
+
+        const data = {
+            name: document.getElementById("full-name").value.trim(),
+            email: document.getElementById("email").value.trim(),
+            edit_type: document.getElementById("edit-type").value,
+            message: document.getElementById("project-details").value.trim()
+        };
+
+        Promise.all([
+            emailjs.send("service_u9s95nw", "template_bjv3pej", data),
+            emailjs.send("service_u9s95nw", "template_dv56f4v", data)
+        ])
+        .then(() => {
+            toast("Message sent successfully ✔", "#2ecc71");
+            form.reset();
+        })
+        .catch(() => {
+            toast("Failed to send ❌", "#e74c3c");
+        });
+    });
+}
+
+/* =======================
+   TOAST MESSAGE
+======================= */
+function toast(text, color) {
+    const box = document.createElement("div");
+    box.textContent = text;
+    box.style.cssText = `
+        position:fixed;
+        top:20px;
+        left:50%;
+        transform:translateX(-50%);
+        background:${color};
+        color:#fff;
+        padding:1rem 2rem;
+        border-radius:6px;
+        z-index:9999;
+    `;
+    document.body.appendChild(box);
+    setTimeout(() => box.remove(), 4000);
+}
+
+/* =======================
+   SMOOTH SCROLL
+======================= */
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener("click", e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute("href"));
+        target?.scrollIntoView({ behavior: "smooth" });
+
+        nav?.classList.remove("nav-active");
+        mobileBtn && (mobileBtn.innerHTML = '<i class="fas fa-bars"></i>');
+    });
+});
+
+});
+    </script>
+</body>
+</html>

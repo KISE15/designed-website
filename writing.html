@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K47 Pro | Professional Writing Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/writing.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Flash Messages Container -->
+    <div id="flash-container"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">K47 LIBRARIES</a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <button class="mode-toggle" id="mode-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Page 1) -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Your Words, Crafted to Perfection</h1>
+            <p>Professional writing services for articles, academics, and all your content needs — tailored to impress your audience.</p>
+            <a href="#services" class="cta-btn">Explore Our Services</a>
+        </div>
+    </section>
+
+    <!-- Services Section (Page 2) -->
+    <section class="services" id="services">
+        <h2 class="section-title">Our Writing Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-newspaper"></i></div>
+                <h3>Article Writing</h3>
+                <p>Engaging, SEO-optimized articles for blogs, magazines, and online platforms — designed to drive traffic and engagement.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-graduation-cap"></i></div>
+                <h3>Academic Writing</h3>
+                <p>Well-researched essays, theses, dissertations, and reports — adhering to strict academic standards and formatting guidelines.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-pencil-alt"></i></div>
+                <h3>Creative Writing</h3>
+                <p>Original stories, poetry, scripts, and fiction — bringing your creative vision to life with compelling narrative and style.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-briefcase"></i></div>
+                <h3>Business Writing</h3>
+                <p>Professional proposals, emails, brochures, and corporate content — enhancing your brand’s communication impact.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-ad"></i></div>
+                <h3>Copywriting</h3>
+                <p>Persuasive sales copy, landing pages, and marketing content — crafted to convert leads into loyal customers.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-book"></i></div>
+                <h3>Editing & Proofreading</h3>
+                <p>Comprehensive review of your content to ensure flawless grammar, clarity, tone, and consistency across all formats.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section (Page 3) -->
+    <section class="portfolio" id="portfolio">
+        <h2 class="section-title">Our Work Portfolio</h2>
+        <div class="portfolio-container">
+            <p> Browse our curated samples to see the quality we deliver for every client.</p>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1551009175-15bdf9dcb580?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Article Writing Sample">
+                    <h3>Tech Blog Article Series</h3>
+                    <p>SEO-optimized content on AI trends</p>
+                    <a href="#" class="portfolio-link" data-pdf="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf">View Full Portfolio <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1575936123452-b67c3203c357?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Academic Writing Sample">
+                    <h3>Master's Thesis - Environmental Science</h3>
+                    <p>Peer-reviewed research on climate resilience</p>
+                    <a href="#" class="portfolio-link" data-pdf="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf">View Full Portfolio <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Business Writing Sample">
+                    <h3>Corporate Brand Proposal</h3>
+                    <p>Rebranding strategy for a retail company</p>
+                    <a href="#" class="portfolio-link" data-pdf="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf">View Full Portfolio <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1535378964138-8f4352c4157e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Creative Writing Sample">
+                    <h3>Short Story Collection</h3>
+                    <p>Fiction pieces exploring human connections</p>
+                    <a href="#" class="portfolio-link" data-pdf="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf">View Full Portfolio <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Our Writing Team">
+        </div>
+        <div class="about-text">
+            <h3>Why Choose WriteCraft Pro?</h3>
+            <p>Founded in 2018, we’re a team of seasoned writers, editors, and researchers dedicated to delivering exceptional content that meets your goals.</p>
+            <p>All our work is 100% original, plagiarism-free, and tailored to your specific requirements. We prioritize timely delivery and open communication to ensure every project exceeds your expectations.</p>
+            <p>Our writers hold advanced degrees in diverse fields, allowing us to handle complex topics across industries with expertise and precision.</p>
+            <a href="#contact" class="cta-btn">Get In Touch Today</a>
+        </div>
+    </section>
+
+
+    <section id="contact" class="contact-block">
+    <div class="section-heading">
+        <h2>Hire Us For Your Next Project</h2>
+        <p>Tell us about your writing needs and we’ll send a custom quote within 24 hours</p>
+    </div>
+
+    <div class="contact-container">
+
+        <!-- ICONS ONLY -->
+        <div class="contact-info-panel">
+            <div class="info-item">
+                <a href="https://wa.me/254742350393" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+
+            <div class="info-item">
+                <a href="https://instagram.com/dx_jellic" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+
+            <div class="info-item">
+                <a href="https://www.tiktok.com/@pj" target="_blank">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+            </div>
+
+            <div class="info-item">
+                <a href="https://twitter.com/pj" target="_blank">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+            </div>
+
+            <div class="info-item">
+                <a href="mailto:edits@editcraftstudio.com">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- FORM -->
+        <form id="quote-request-form" class="quote-form">
+            <h3>Send Us Your Writing Request</h3>
+
+            <div class="form-group">
+                <label>Your Full Name</label>
+                <input type="text" id="full-name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" id="email" required>
+            </div>
+
+            <div class="form-group">
+                <label>Type of Editing</label>
+                <select id="edit-type" required>
+                    <option value="">Select Service</option>
+                    <option>Article Writing</option>
+                    <option>Academic Writing</option>
+                    <option>Creative Writing</option>
+                    <option>Business Writing</option>
+                    <option>Copywriting</option>
+                    <option>Editing & Proofreading</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Project Details</label>
+                <textarea id="project-details" rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="primary-btn">Send Request</button>
+        </form>
+
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <!-- BRAND -->
+        <div class="footer-brand">
+            <h3>K47SERVICES</h3>
+            <p>
+         We deliver clean, clear, and engaging writing by focusing on simplicity, strong structure, and careful editing. 
+         Every piece is crafted to be easy to read, purposeful, and free of unnecessary complexity—so the message connects quickly and effectively with the audience.
+            </p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="footer-contact">
+            <h4>Contact</h4>
+            <p><i class="fa-solid fa-envelope"></i>k47services@gmail.com</p>
+            <p><i class="fa-brands fa-whatsapp"></i> +254 742 350 393</p>
+            <p><i class="fa-solid fa-location-dot"></i> Nairobi, Kenya</p>
+        </div>
+
+        <!-- SOCIALS -->
+        <div class="footer-socials">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+                <a href="https://wa.me/254742350393" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a href="https://instagram.com/dx_jellic" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://www.tiktok.com/@pj" target="_blank">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+                <a href="https://twitter.com/pj" target="_blank">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+    <div class="footer-bottom">
+        <p>© 2026 K47SERVICES .</p>
+        <p>Built with precision in Nairobi 🇰🇪</p>
+    </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script>
+/* =======================
+   SCROLL PROGRESS BAR
+======================= */
+window.addEventListener('scroll', () => {
+    const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+    const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    const scrolled = (winScroll / height) * 100;
+    document.querySelector('.scroll-progress').style.width = scrolled + '%';
+});
+
+/* =======================
+   MOBILE MENU TOGGLE
+======================= */
+const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+const navLinks = document.getElementById('nav-links');
+
+mobileMenuBtn.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+    mobileMenuBtn.innerHTML = navLinks.classList.contains('active')
+        ? '<i class="fas fa-times"></i>'
+        : '<i class="fas fa-bars"></i>';
+});
+
+/* =======================
+   LIGHT / DARK MODE
+======================= */
+const modeToggle = document.getElementById('mode-toggle');
+const body = document.body;
+const icon = modeToggle.querySelector('i');
+
+if (
+    localStorage.getItem('mode') === 'light' ||
+    (!localStorage.getItem('mode') &&
+        window.matchMedia('(prefers-color-scheme: light)').matches)
+) {
+    body.classList.add('light-mode');
+    icon.classList.replace('fa-moon', 'fa-sun');
+}
+
+modeToggle.addEventListener('click', () => {
+    body.classList.toggle('light-mode');
+
+    if (body.classList.contains('light-mode')) {
+        icon.classList.replace('fa-moon', 'fa-sun');
+        localStorage.setItem('mode', 'light');
+    } else {
+        icon.classList.replace('fa-sun', 'fa-moon');
+        localStorage.setItem('mode', 'dark');
+    }
+});
+
+/* =======================
+   PDF MODAL
+======================= */
+const pdfModal = document.getElementById('pdf-modal');
+const closeModal = document.getElementById('close-modal');
+const pdfViewer = document.getElementById('pdf-viewer');
+const modalTitle = document.getElementById('modal-title');
+const portfolioLinks = document.querySelectorAll('.portfolio-link');
+
+portfolioLinks.forEach(link => {
+    link.addEventListener('click', e => {
+        e.preventDefault();
+        pdfViewer.src = link.getAttribute('data-pdf');
+        modalTitle.textContent = link.parentElement.querySelector('h3').textContent;
+        pdfModal.style.display = 'block';
+    });
+});
+
+function closePdfModal() {
+    pdfModal.style.display = 'none';
+    pdfViewer.src = '';
+}
+
+closeModal.addEventListener('click', closePdfModal);
+
+window.addEventListener('click', e => {
+    if (e.target === pdfModal) closePdfModal();
+});
+
+/* =======================
+   SMOOTH SCROLL
+======================= */
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', e => {
+        e.preventDefault();
+        const targetId = anchor.getAttribute('href');
+        if (targetId !== '#') {
+            document.querySelector(targetId)?.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        if (navLinks.classList.contains('active')) {
+            navLinks.classList.remove('active');
+            mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+        }
+    });
+});
+
+emailjs.init("GvOQVv1eYepd3tT3M");
+document.addEventListener("DOMContentLoaded", () => {
+
+  const form = document.getElementById("quote-request-form");
+
+if (form) {
+    form.addEventListener("submit", e => {
+        e.preventDefault();
+        e.stopPropagation();
+
+        const data = {
+            name: document.getElementById("full-name").value.trim(),
+            email: document.getElementById("email").value.trim(),
+            edit_type: document.getElementById("edit-type").value,
+            message: document.getElementById("project-details").value.trim()
+        };
+
+        Promise.all([
+            emailjs.send("service_u9s95nw", "template_bjv3pej", data),
+            emailjs.send("service_u9s95nw", "template_dv56f4v", data)
+        ])
+        .then(() => {
+            toast("Message sent successfully ✔", "#2ecc71");
+            form.reset();
+        })
+        .catch(() => {
+            toast("Failed to send ❌", "#e74c3c");
+        });
+    });
+}
+
+/* =======================
+   TOAST MESSAGE
+======================= */
+function toast(text, color) {
+    const box = document.createElement("div");
+    box.textContent = text;
+    box.style.cssText = `
+        position:fixed;
+        top:20px;
+        left:50%;
+        transform:translateX(-50%);
+        background:${color};
+        color:#fff;
+        padding:1rem 2rem;
+        border-radius:6px;
+        z-index:9999;
+    `;
+    document.body.appendChild(box);
+    setTimeout(() => box.remove(), 4000);
+}
+
+/* =======================
+   SMOOTH SCROLL
+======================= */
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener("click", e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute("href"));
+        target?.scrollIntoView({ behavior: "smooth" });
+
+        nav?.classList.remove("nav-active");
+        mobileBtn && (mobileBtn.innerHTML = '<i class="fas fa-bars"></i>');
+    });
+});
+
+});
+</script>
+
+</body>
+</html>

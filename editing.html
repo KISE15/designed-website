@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EditCraft Studio | Professional Editing Services</title>
+    <link rel="stylesheet" href="css/editing.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+</head>
+<body>
+    <!-- Critical Dark Mode Toggle Button -->
+    <button class="mode-toggle" id="mode-toggle">
+        <i class="fas fa-sun"></i> <span class="toggle-label">Light Mode</span>
+    </button>
+
+    <!-- Page Header & Navigation -->
+    <header id="top-header">
+        <div class="header-container">
+            <a href="#" class="brand-logo">K47 STUDIOS</a>
+            <button class="mobile-nav-trigger" id="mobile-nav-trigger">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Our Expertise</a></li>
+                    <li><a href="#portfolio">Portfolio <span class="highlight-tag">Featured</span></a></li>
+                    <li><a href="#process">Workflow</a></li>
+                    <li><a href="#contact">Hire Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Precision in Every Pixel & Frame</h1>
+            <p>Professional video, image, audio & document editing tailored to elevate your content</p>
+            <div class="hero-cta">
+                <a href="#portfolio" class="btn primary-btn">Browse Our Work</a>
+                <a href="#contact" class="btn secondary-btn">Get A Quote</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#services"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-block">
+        <div class="section-heading">
+            <h2>What We Edit</h2>
+            <p>Comprehensive editing solutions for all your content needs</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card video-editing">
+                <div class="service-icon">
+                    <i class="fas fa-video"></i>
+                </div>
+                <h3>Video Editing</h3>
+                <ul>
+                    <li>Short-form reels & TikToks</li>
+                    <li>Corporate videos & ads</li>
+                    <li>Wedding & event films</li>
+                    <li>Color grading & motion graphics</li>
+                </ul>
+                <a href="#portfolio" class="card-link">View Video Work</a>
+            </div>
+            <div class="service-card image-editing">
+                <div class="service-icon">
+                    <i class="fas fa-image"></i>
+                </div>
+                <h3>Image Editing</h3>
+                <ul>
+                    <li>Portrait retouching & enhancement</li>
+                    <li>Product photography editing</li>
+                    <li>Background removal & manipulation</li>
+                    <li>Batch photo processing</li>
+                </ul>
+                <a href="#portfolio" class="card-link">View Image Work</a>
+            </div>
+            <div class="service-card audio-editing">
+                <div class="service-icon">
+                    <i class="fas fa-volume-up"></i>
+                </div>
+                <h3>Audio Editing</h3>
+                <ul>
+                    <li>Podcast cleaning & mastering</li>
+                    <li>Music mixing & sound design</li>
+                    <li>Voice-over editing & syncing</li>
+                    <li>Noise reduction & restoration</li>
+                </ul>
+                <a href="#portfolio" class="card-link">View Audio Work</a>
+            </div>
+            <div class="service-card document-editing">
+                <div class="service-icon">
+                    <i class="fas fa-file-alt"></i>
+                </div>
+                <h3>Document Editing</h3>
+                <ul>
+                    <li>PDF formatting & enhancement</li>
+                    <li>Resume/CV design tweaks</li>
+                    <li>Brochure & flyer editing</li>
+                    <li>Text correction & layout optimization</li>
+                </ul>
+                <a href="#portfolio" class="card-link">View Document Work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section (Prioritized) -->
+    <section id="portfolio" class="portfolio-block">
+        <div class="section-heading">
+            <h2>Our Edited Work</h2>
+            <p>Explore samples of our precision editing across all categories</p>
+        </div>
+
+        <!-- Portfolio Filter Tabs -->
+        <div class="portfolio-tabs">
+            <button class="tab-btn active" data-tab="all">All Work</button>
+            <button class="tab-btn" data-tab="video">Video</button>
+            <button class="tab-btn" data-tab="image">Image</button>
+            <button class="tab-btn" data-tab="audio">Audio</button>
+            <button class="tab-btn" data-tab="document">Document</button>
+        </div>
+
+        <!-- Portfolio Grid -->
+        <div class="portfolio-grid">
+            <!-- Video Portfolio Items -->
+            <div class="portfolio-item" data-category="video">
+                <div class="item-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1473&q=80" alt="Corporate Promo Video">
+                    <div class="item-overlay">
+                        <a href="#" class="view-work" data-type="video" data-link="https://player.vimeo.com/video/234396509">View Full Edit</a>
+                    </div>
+                </div>
+                <h4>Tech Company Promo Video</h4>
+                <p>Color grading + motion graphics integration</p>
+            </div>
+            <div class="portfolio-item" data-category="video">
+                <div class="item-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1581090464777-5161130d5189?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Wedding Highlight Reel">
+                    <div class="item-overlay">
+                        <a href="#" class="view-work" data-type="video" data-link="https://player.vimeo.com/video/152261523">View Full Edit</a>
+                    </div>
+                </div>
+                <h4>Wedding Highlight Reel</h4>
+                <p>Editing + audio sync + color correction</p>
+            </div>
+
+            <!-- Image Portfolio Items -->
+            <div class="portfolio-item" data-category="image">
+                <div class="item-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Product Photo Edit">
+                    <div class="item-overlay">
+                        <a href="#" class="view-work" data-type="image" data-link="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80">View Before/After</a>
+                    </div>
+                </div>
+                <h4>E-Commerce Product Edits</h4>
+                <p>Background removal + shadow enhancement</p>
+            </div>
+            <div class="portfolio-item" data-category="image">
+                <div class="item-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1535378964138-8f4352c4157e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Portrait Retouch">
+                    <div class="item-overlay">
+                        <a href="#" class="view-work" data-type="image" data-link="https://images.unsplash.com/photo-1535378964138-8f4352c4157e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80">View Before/After</a>
+                    </div>
+                </div>
+                <h4>Professional Portrait Retouch</h4>
+                <p>Skin smoothing + lighting correction</p>
+            </div>
+
+            <!-- Audio Portfolio Item -->
+            <div class="portfolio-item" data-category="audio">
+                <div class="item-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Podcast Editing">
+                    <div class="item-overlay">
+                        <a href="#" class="view-work" data-type="audio" data-link="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">Listen to Edit</a>
+                    </div>
+                </div>
+                <h4>Business Podcast Episode</h4>
+                <p>Noise reduction + intro/outro integration</p>
+            </div>
+
+            <!-- Document Portfolio Item -->
+            <div class="portfolio-item" data-category="document">
+                <div class="item-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="PDF Brochure Edit">
+                    <div class="item-overlay">
+                        <a href="#" class="view-work" data-type="document" data-link="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf">View Full Document</a>
+                    </div>
+                </div>
+                <h4>Company Brochure Formatting</h4>
+                <p>Layout optimization + text correction</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workflow Section -->
+    <section id="process" class="workflow-block">
+        <div class="section-heading">
+            <h2>Our Editing Workflow</h2>
+            <p>Transparent steps to deliver perfect edits every time</p>
+        </div>
+        <div class="workflow-steps">
+            <div class="step-item">
+                <div class="step-number">01</div>
+                <h3>Project Brief</h3>
+                <p>We discuss your goals, timeline & specific editing requirements</p>
+            </div>
+            <div class="step-item">
+                <div class="step-number">02</div>
+                <h3>Content Handover</h3>
+                <p>You share raw files via secure cloud transfer or physical media</p>
+            </div>
+            <div class="step-item">
+                <div class="step-number">03</div>
+                <h3>Editing & Draft</h3>
+                <p>We create the first edit and share a preview for your feedback</p>
+            </div>
+            <div class="step-item">
+                <div class="step-number">04</div>
+                <h3>Revisions</h3>
+                <p>We incorporate your feedback with up to 3 free revision rounds</p>
+            </div>
+            <div class="step-item">
+                <div class="step-number">05</div>
+                <h3>Delivery</h3>
+                <p>We deliver final files in your preferred format & resolution</p>
+            </div>
+        </div>
+    </section>
+
+<section id="contact" class="contact-block">
+    <div class="section-heading">
+        <h2>Hire Us For Your Next Project</h2>
+        <p>Tell us about your editing needs and we’ll send a custom quote within 24 hours</p>
+    </div>
+
+    <div class="contact-container">
+
+        <!-- ICONS ONLY -->
+        <div class="contact-info-panel">
+            <div class="info-item">
+                <a href="https://wa.me/254742350393" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+
+            <div class="info-item">
+                <a href="https://instagram.com/dx_jellic" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+
+            <div class="info-item">
+                <a href="https://www.tiktok.com/@pj" target="_blank">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+            </div>
+
+            <div class="info-item">
+                <a href="https://twitter.com/pj" target="_blank">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+            </div>
+
+            <div class="info-item">
+                <a href="mailto:edits@editcraftstudio.com">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- FORM -->
+        <form id="quote-request-form" class="quote-form">
+            <h3>Send An Editing Request</h3>
+
+            <div class="form-group">
+                <label>Your Full Name</label>
+                <input type="text" id="full-name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" id="email" required>
+            </div>
+
+            <div class="form-group">
+                <label>Type of Editing</label>
+                <select id="edit-type" required>
+                    <option value="">Select Service</option>
+                    <option>Video Editing</option>
+                    <option>Image Editing</option>
+                    <option>Audio Editing</option>
+                    <option>Document Editing</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Project Details</label>
+                <textarea id="project-details" rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="primary-btn">Send Request</button>
+        </form>
+
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <!-- BRAND -->
+        <div class="footer-brand">
+            <h3>EditCraft Studio</h3>
+            <p>
+                We help creators, brands, and businesses tell powerful stories through
+                high-quality editing and creative production.
+            </p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="footer-contact">
+            <h4>Contact</h4>
+            <p><i class="fa-solid fa-envelope"></i> edits@editcraftstudio.com</p>
+            <p><i class="fa-brands fa-whatsapp"></i> +254 742 350 393</p>
+            <p><i class="fa-solid fa-location-dot"></i> Nairobi, Kenya</p>
+        </div>
+
+        <!-- SOCIALS -->
+        <div class="footer-socials">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+                <a href="https://wa.me/254742350393" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a href="https://instagram.com/dx_jellic" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://www.tiktok.com/@pj" target="_blank">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+                <a href="https://twitter.com/pj" target="_blank">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+    <div class="footer-bottom">
+        <p>© 2026 EditCraft Studio. All rights reserved.</p>
+        <p>Built with precision in Nairobi 🇰🇪</p>
+    </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script>
+
+/* =======================
+   EMAILJS INIT
+======================= */
+
+emailjs.init("GvOQVv1eYepd3tT3M");
+document.addEventListener("DOMContentLoaded", () => {
+
+
+/* =======================
+   DARK / LIGHT MODE
+======================= */
+const body = document.body;
+const modeToggle = document.getElementById("mode-toggle");
+
+if (modeToggle) {
+    const icon = modeToggle.querySelector("i");
+    const label = modeToggle.querySelector(".toggle-label");
+
+    const savedMode = localStorage.getItem("editcraft-mode") || "dark";
+    setMode(savedMode);
+
+    modeToggle.addEventListener("click", () => {
+        setMode(
+            localStorage.getItem("editcraft-mode") === "dark"
+                ? "light"
+                : "dark"
+        );
+    });
+
+    function setMode(mode) {
+        body.classList.toggle("dark-mode", mode === "dark");
+        body.classList.toggle("light-mode", mode === "light");
+        icon.className = mode === "dark" ? "fas fa-sun" : "fas fa-moon";
+        label.textContent = mode === "dark" ? "Light Mode" : "Dark Mode";
+        localStorage.setItem("editcraft-mode", mode);
+    }
+}
+
+/* =======================
+   MOBILE NAV
+======================= */
+const mobileBtn = document.getElementById("mobile-nav-trigger");
+const nav = document.getElementById("main-nav");
+
+if (mobileBtn && nav) {
+    mobileBtn.addEventListener("click", () => {
+        nav.classList.toggle("nav-active");
+        mobileBtn.innerHTML = nav.classList.contains("nav-active")
+            ? '<i class="fas fa-times"></i>'
+            : '<i class="fas fa-bars"></i>';
+    });
+}
+
+/* =======================
+   PORTFOLIO FILTER
+======================= */
+const tabs = document.querySelectorAll(".tab-btn");
+const works = document.querySelectorAll(".portfolio-item");
+
+tabs.forEach(tab => {
+    tab.addEventListener("click", () => {
+        tabs.forEach(t => t.classList.remove("active"));
+        tab.classList.add("active");
+
+        const filter = tab.dataset.tab;
+        works.forEach(work => {
+            work.style.display =
+                filter === "all" || work.dataset.category === filter
+                    ? "block"
+                    : "none";
+        });
+    });
+});
+
+/* =======================
+   WORK PREVIEW MODAL
+======================= */
+const modal = document.getElementById("work-preview-modal");
+const modalTitle = document.getElementById("modal-title");
+const modalContent = document.getElementById("modal-content-area");
+const closeModal = document.getElementById("close-modal");
+
+document.querySelectorAll(".view-work").forEach(link => {
+    link.addEventListener("click", e => {
+        e.preventDefault();
+
+        const type = link.dataset.type;
+        const src = link.dataset.link;
+        const title = link.closest(".portfolio-item")
+            ?.querySelector("h4")?.textContent || "";
+
+        modalTitle.textContent = title;
+
+        const views = {
+            video: `<iframe src="${src}" width="100%" height="400" allowfullscreen></iframe>`,
+            image: `<img src="${src}" style="width:100%;max-height:500px;object-fit:contain;">`,
+            audio: `<audio controls style="width:100%"><source src="${src}"></audio>`,
+            document: `<iframe src="${src}" width="100%" height="500"></iframe>`
+        };
+
+        modalContent.innerHTML = views[type] || "";
+        modal.style.display = "block";
+    });
+});
+
+if (closeModal) {
+    closeModal.onclick = closePreview;
+    window.onclick = e => e.target === modal && closePreview();
+}
+
+function closePreview() {
+    modal.style.display = "none";
+    modalContent.innerHTML = "";
+}
+
+/* =======================
+   EMAIL FORM (CLIENT + YOU)
+======================= */
+const form = document.getElementById("quote-request-form");
+
+if (form) {
+    form.addEventListener("submit", e => {
+        e.preventDefault();
+        e.stopPropagation();
+
+        const data = {
+            name: document.getElementById("full-name").value.trim(),
+            email: document.getElementById("email").value.trim(),
+            edit_type: document.getElementById("edit-type").value,
+            message: document.getElementById("project-details").value.trim()
+        };
+
+        Promise.all([
+            emailjs.send("service_u9s95nw", "template_bjv3pej", data),
+            emailjs.send("service_u9s95nw", "template_dv56f4v", data)
+        ])
+        .then(() => {
+            toast("Message sent successfully ✔", "#2ecc71");
+            form.reset();
+        })
+        .catch(() => {
+            toast("Failed to send ❌", "#e74c3c");
+        });
+    });
+}
+
+/* =======================
+   TOAST MESSAGE
+======================= */
+function toast(text, color) {
+    const box = document.createElement("div");
+    box.textContent = text;
+    box.style.cssText = `
+        position:fixed;
+        top:20px;
+        left:50%;
+        transform:translateX(-50%);
+        background:${color};
+        color:#fff;
+        padding:1rem 2rem;
+        border-radius:6px;
+        z-index:9999;
+    `;
+    document.body.appendChild(box);
+    setTimeout(() => box.remove(), 4000);
+}
+
+/* =======================
+   SMOOTH SCROLL
+======================= */
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener("click", e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute("href"));
+        target?.scrollIntoView({ behavior: "smooth" });
+
+        nav?.classList.remove("nav-active");
+        mobileBtn && (mobileBtn.innerHTML = '<i class="fas fa-bars"></i>');
+    });
+});
+
+});
+</script>
+</body>
+</html>
